@@ -41,11 +41,6 @@ export default function TicketForm({
   isEditable = true,
   isManager = false,
 }: Props) {
-<<<<<<< HEAD
-=======
-  // const isManager = Array.isArray(techs);
-
->>>>>>> 565d4c85823bf59012f4ffaba7b034ac5e4d280f
   const defaultValues: insertTicketSchemaType = {
     id: ticket?.id ?? "(New)",
     customerId: ticket?.customerId ?? customer.id,

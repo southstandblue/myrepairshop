@@ -122,7 +122,6 @@ export default async function TicketFormPage({
         const users = usersResponse?.users;
 
         const techs = users
-<<<<<<< HEAD
           ? users
               .filter(
                 (user): user is { email: string } =>
@@ -132,12 +131,6 @@ export default async function TicketFormPage({
                 id: user.email?.toLowerCase(),
                 description: user.email?.toLowerCase(),
               }))
-=======
-          ? users.map((user) => ({
-              id: user.email?.toLowerCase(),
-              description: user.email?.toLowerCase(),
-            }))
->>>>>>> 565d4c85823bf59012f4ffaba7b034ac5e4d280f
           : [];
 
         return (

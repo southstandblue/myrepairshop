@@ -64,11 +64,7 @@ export default function TicketTable({ data }: Props) {
     const params = searchParams;
     const page = params.get("page");
     return page ? parseInt(page) - 1 : 0;
-<<<<<<< HEAD
-  }, [searchParams.get("page")]); // eslint-disable-line react-hooks/exhaustive-deps
-=======
   }, [searchParams]);
->>>>>>> 565d4c85823bf59012f4ffaba7b034ac5e4d280f
 
   const columnHeadersArray: Array<keyof RowType> = [
     "ticketDate",
